@@ -118,8 +118,8 @@
   "sameAs": ["{{ page.url | absolute_url }}"],
   "publisher": {
     "@type": "Organization",
-    "name": "Umplify Technologies Inc.",
-    "url": "{{ site.url }}"
+    "name": "Acquiror AI Inc.",
+    "url": "{{ page.product_url | default: site.url }}"
   },
   "image": "{{ absolute_seo_image }}"
 }
