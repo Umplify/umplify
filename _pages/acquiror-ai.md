@@ -5,7 +5,7 @@ layout: single
 author_profile: false
 product_schema: true          # renders Schema.org SoftwareApplication JSON-LD via _includes/head/custom.html
 product_url: https://acquiror.ai
-excerpt: "Acquiror AI, built by Umplify, is the deal diligence platform for business acquirers. Turn a signed LOI into an investor-ready memo in days, with Quality of Earnings, valuation, financing, and the memo on one deal record."
+excerpt: "Acquiror AI is the deal diligence platform for business acquirers, owned by Acquiror AI Inc. and built and operated by Umplify under contract. Turn a signed LOI into an investor-ready memo in days, with Quality of Earnings, valuation, financing, and the memo on one deal record."
 header:
   custom_hero: acquiror-hero.html      # Acquiror AI branded hero instead of the theme overlay
   overlay_image: /assets/images/revamp/hero-ai.svg   # still used for OG/Twitter image
@@ -13,7 +13,9 @@ header:
 
 ## Why acquirers use it
 
-The package lenders and investors expect should not depend on one person's spreadsheet. Acquiror AI, built by Umplify, makes every number traceable to its source, every override logged with a reason, and every decision recorded.
+The package lenders and investors expect should not depend on one person's spreadsheet. Acquiror AI makes every number traceable to its source, every override logged with a reason, and every decision recorded.
+
+Acquiror AI is a product of Acquiror AI Inc. Umplify built it and operates it under contract.
 
 ## Who it is for
 
@@ -68,7 +70,7 @@ Plans cover solo acquirers through firms and enterprise teams, with monthly or a
 
 ## Built with the same engineering we bring to client work
 
-Acquiror AI is designed and run by Umplify. The patterns behind it are the ones we deliver for clients: [agentic workflows](/agentic-workflow-design/) with human approval at the points that matter, [private knowledge and secure execution](/private-knowledge-secure-execution/) with source-cited answers, [enterprise AI integration](/enterprise-ai-integration/) through MCP, and [AI governance and productionization](/ai-governance-productionization/) that makes every output reviewable.
+Acquiror AI is owned by Acquiror AI Inc. Umplify built it and operates it under contract. The patterns behind it are the ones we deliver for clients: [agentic workflows](/agentic-workflow-design/) with human approval at the points that matter, [private knowledge and secure execution](/private-knowledge-secure-execution/) with source-cited answers, [enterprise AI integration](/enterprise-ai-integration/) through MCP, and [AI governance and productionization](/ai-governance-productionization/) that makes every output reviewable.
 
 If you want a production AI product of your own built to that standard, that is the conversation to have with us.
 
